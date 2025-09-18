@@ -1,0 +1,56 @@
+.page {
+  padding: 2rem;
+}
+
+.page h2 {
+  font-size: 2rem;
+  color: #006400;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.market-item {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+}
+
+.market-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+.market-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.market-item p {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.market-item button {
+  margin-top: 0.8rem;
+  padding: 0.6rem 1rem;
+  background: #006400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.market-item button:hover {
+  background: #228b22;
+}

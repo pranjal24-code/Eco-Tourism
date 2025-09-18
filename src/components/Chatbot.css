@@ -1,0 +1,78 @@
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.chat-toggle {
+  background: #006400;
+  color: white;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.chat-window {
+  width: 300px;
+  height: 400px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.chat-header {
+  background: #006400;
+  color: white;
+  padding: 0.8rem;
+  font-weight: bold;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 0.8rem;
+  overflow-y: auto;
+}
+
+.chat-msg {
+  margin: 0.4rem 0;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  max-width: 80%;
+}
+
+.chat-msg.user {
+  background: #e0ffe0;
+  align-self: flex-end;
+}
+
+.chat-msg.bot {
+  background: #f0f0f0;
+  align-self: flex-start;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 0.6rem;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  background: #228b22;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}

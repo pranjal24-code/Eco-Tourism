@@ -1,0 +1,18 @@
+.page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.page h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #006400;
+}
+
+.page p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #444;
+}

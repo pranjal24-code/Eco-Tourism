@@ -1,0 +1,307 @@
+/* BASE
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Poppins', sans-serif; background:#f0f2f5; color:#222; }
+a { text-decoration:none; }
+
+/* HERO */
+/* .hero { position:relative; height:100vh; display:flex; justify-content:center; align-items:center; text-align:center; background:url('/images/jharkhand-hero.jpg') center/cover no-repeat; }
+.hero-overlay { position:absolute; inset:0; background:rgba(40,167,69,0.5); backdrop-filter:blur(3px);}
+.hero-content { position:relative; color:#fff; z-index:2; max-width:900px; animation:fadeInUp 1.5s ease;}
+.hero h1 { font-size:4rem; text-shadow:0 10px 30px rgba(0,0,0,0.6); margin-bottom:1rem; }
+.hero p { font-size:1.5rem; margin-bottom:2rem; }
+.cta-btn { background:linear-gradient(135deg,#28a745,#1e7e34); padding:1rem 2.5rem; border-radius:50px; color:#fff; font-weight:600; transition:all 0.3s; }
+.cta-btn:hover { transform:scale(1.05); } */
+
+/* HERO HIGHLIGHTS */
+/* .hero-highlights { display:flex; justify-content:center; gap:2rem; margin-top:2rem; }
+.hero-highlights div { background:rgba(255,255,255,0.2); padding:1rem 2rem; border-radius:15px; backdrop-filter:blur(10px); }
+.hero-highlights h2 { font-size:2rem; color:#fff; }
+.hero-highlights p { color:#f0f0f0; } */
+
+/* SECTIONS */
+/* .page-container { padding:5rem 2rem; max-width:1200px; margin:0 auto; }
+h2 { font-size:2.8rem; margin-bottom:2rem; color:#1e7e34; text-align:center; } */
+
+/* CARD GRID */
+/* .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; } */
+
+/* FEATURE CARDS */
+/* .card-grid .card { background:rgba(255,255,255,0.3); backdrop-filter:blur(10px); border-radius:20px; box-shadow:0 8px 30px rgba(0,0,0,0.1); padding:1.5rem; transition:all 0.3s; }
+.card-grid .card:hover { transform:translateY(-10px); box-shadow:0 15px 40px rgba(0,0,0,0.2); } */
+
+/* LISTS */
+/* .features-list { list-style:none; padding:0; display:grid; gap:1rem; margin-top:2rem; }
+.features-list li { background:rgba(255,255,255,0.25); padding:1rem 1.5rem; border-radius:15px; backdrop-filter:blur(8px); transition:all 0.3s; }
+.features-list li:hover { transform:scale(1.03); } */
+
+/* ABOUT IMAGES */
+/* .about-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.about-images img {
+  width: 100%;
+  height: 350px; /* fix a height */
+  /* border-radius: 15px;
+  object-fit: cover; /* crop instead of stretch */
+  /* transition: transform 0.4s;
+} */
+
+/* .about-images img:hover {
+  transform: scale(1.05);
+}   */
+
+/* TESTIMONIALS */
+/* .testimonial { background:rgba(255,255,255,0.25); backdrop-filter:blur(8px); border-radius:20px; padding:2rem; transition:all 0.3s; }
+.testimonial:hover { transform:scale(1.03); box-shadow:0 12px 35px rgba(0,0,0,0.2); } */
+
+/* FAQ */
+/* .faq-list div { background:rgba(255,255,255,0.25); backdrop-filter:blur(8px); margin:1rem 0; padding:1.5rem; border-radius:15px; transition:all 0.3s; }
+.faq-list div:hover { transform:scale(1.02); } */
+
+/* CTA SECTION */
+/* .cta-section { text-align:center; padding:4rem 2rem; background:linear-gradient(135deg,#28a745,#1e7e34); color:#fff; border-radius:20px; margin:3rem 2rem; }
+.cta-section h2 { font-size:3rem; margin-bottom:1rem; color: white; }
+.cta-section p { font-size:1.2rem; margin-bottom:1.5rem; }
+.cta-btn{margin-bottom: -2rem; } */
+
+/* ANIMATION */
+/* @keyframes fadeInUp { from{transform:translateY(60px);opacity:0;} to{transform:translateY(0);opacity:1;} } */
+
+/* RESPONSIVE */
+/* @media(max-width:992px){ .hero h1{font-size:3rem;} .page-container{padding:4rem 1rem;} }
+@media(max-width:600px){ .hero h1{font-size:2rem;} .hero p{font-size:1rem;} } */
+ 
+
+/* BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f2f5;
+  color: #222;
+}
+a {
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: center/cover no-repeat;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 90, 50, 0.45); /* softer transparent overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+  z-index: 2;
+  max-width: 900px;
+  animation: fadeInUp 1.5s ease;
+}
+.hero h1 {
+  font-size: 4rem;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+.cta-btn {
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.cta-btn:hover {
+  transform: scale(1.05);
+}
+
+/* HERO HIGHLIGHTS */
+.hero-highlights {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.hero-highlights div {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 1rem 2rem;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+.hero-highlights h2 {
+  font-size: 2rem;
+  color: #fff;
+}
+.hero-highlights p {
+  color: #f0f0f0;
+}
+
+/* SECTIONS */
+.page-container {
+  padding: 5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h2 {
+  font-size: 2.8rem;
+  margin-bottom: 2rem;
+  color: #1e7e34;
+  text-align: center;
+}
+
+/* CARD GRID */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* FEATURE CARDS */
+.card-grid .card {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: all 0.3s;
+}
+.card-grid .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* LISTS */
+.features-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.features-list li {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 1rem 1.5rem;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  transition: all 0.3s;
+}
+.features-list li:hover {
+  transform: scale(1.03);
+}
+
+/* ABOUT IMAGES */
+.about-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.about-images img {
+  width: 100%;
+  height: 350px; /* fixed height */
+  border-radius: 15px;
+  object-fit: cover; /* crop instead of stretch */
+  transition: transform 0.4s;
+}
+.about-images img:hover {
+  transform: scale(1.05);
+}
+
+/* TESTIMONIALS */
+.testimonial {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 2rem;
+  transition: all 0.3s;
+}
+.testimonial:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* FAQ */
+.faq-list div {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  margin: 1rem 0;
+  padding: 1.5rem;
+  border-radius: 15px;
+  transition: all 0.3s;
+}
+.faq-list div:hover {
+  transform: scale(1.02);
+}
+
+/* CTA SECTION */
+.cta-section {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  color: #fff;
+  border-radius: 20px;
+  margin: 3rem 2rem;
+}
+.cta-section h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+.cta-section p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.cta-btn {
+  margin-bottom: -2rem;
+}
+
+/* ANIMATION */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+  .page-container {
+    padding: 4rem 1rem;
+  }
+}
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
